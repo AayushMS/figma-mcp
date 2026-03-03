@@ -135,6 +135,54 @@
       box-shadow: 0 20px 60px rgba(184,115,51,0.35), inset 0 -8px 24px rgba(0,0,0,0.2);
       margin-top: 12px;
     }
+
+    /* CTA BAND */
+    .cta-band {
+      background: var(--cta-band);
+      padding: 96px 24px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+    .cta-band h2 {
+      font-family: var(--ff-serif);
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 700;
+      color: var(--text);
+      max-width: 500px;
+    }
+    .cta-band p {
+      font-size: 1rem;
+      color: #6B4226;
+    }
+    .btn-outline {
+      display: inline-block;
+      border: 2px solid var(--copper);
+      color: var(--copper);
+      text-decoration: none;
+      padding: 13px 34px;
+      border-radius: 4px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      transition: background 0.2s, color 0.2s;
+    }
+    .btn-outline:hover { background: var(--copper); color: #FAF6F0; }
+
+    /* FOOTER */
+    footer {
+      background: var(--text);
+      color: var(--subtle);
+      padding: 28px 48px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.8125rem;
+    }
+    footer .brand { color: var(--copper); font-family: var(--ff-serif); font-size: 1rem; font-weight: 700; letter-spacing: 0.12em; }
   </style>
 </head>
 <body>
@@ -195,5 +243,18 @@
 
   </div>
 </section>
+
+<!-- CTA BAND -->
+<section class="cta-band">
+  <h2>Ready to elevate your drink?</h2>
+  <p>Join thousands who've made the switch to copper.</p>
+  <a href="#" class="btn-outline">Shop Now</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <span class="brand">COPPR</span>
+  <span>© 2026 COPPR. All rights reserved.</span>
+</footer>
 </body>
 </html>
